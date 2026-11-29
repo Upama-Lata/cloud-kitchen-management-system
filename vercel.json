@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "installCommand": "npm install --prefix server && npm install --prefix client",
+  "installCommand": "npm install --include=dev && npm install --prefix client --include=dev && npm install --prefix server --include=dev",
   "buildCommand": "npm run build --prefix client",
   "outputDirectory": "client/dist",
   "functions": {
