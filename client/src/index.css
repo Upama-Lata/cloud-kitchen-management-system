@@ -49,3 +49,7 @@
     border: none !important;
   }
 }
+
+body, .bg-slate-50, .bg-gray-50 { background-color: #FFF8F1 !important; }
+header, .border-b.bg-white { background: linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 50%, #FEF3C7 100%) !important; border-bottom: 1px solid #FDBA74 !important; }
+h1 { background: linear-gradient(90deg, #EA580C, #D97706, #DC2626); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800 !important; }

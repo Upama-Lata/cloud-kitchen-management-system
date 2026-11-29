@@ -320,7 +320,7 @@ export default function AdminDashboard() {
                     onChange={(e) => setLogFilter({ ...logFilter, category: e.target.value })}
                     className="px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white"
                   >
-                    <option value="all">All Categories</option>
+                    <option value="all">🍽️ All Categories</option>
                     <option value="auth">Auth</option>
                     <option value="order">Order</option>
                     <option value="payment">Payment</option>

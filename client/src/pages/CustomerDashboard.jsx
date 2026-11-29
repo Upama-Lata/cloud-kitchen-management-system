@@ -195,7 +195,7 @@ export default function CustomerDashboard() {
 
   return (
     <DashboardLayout
-      title="Order Fresh From Our Kitchens"
+      title="✨ Order Fresh From Our Kitchens"
       subtitle="Combine dishes across multiple virtual brands in a single delivery"
       navItems={navItems}
       activeTab={activeTab}
