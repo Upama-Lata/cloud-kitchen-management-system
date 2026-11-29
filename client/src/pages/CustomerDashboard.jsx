@@ -321,7 +321,7 @@ export default function CustomerDashboard() {
             <div className="flex flex-wrap gap-2 pt-1 border-t border-slate-100">
               {categories.map((cat) => (
                 <button
-                  key={getFoodIcon(cat)}{cat}
+                  key={cat}
                   type="button"
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-3 py-1 rounded-lg text-xs font-semibold transition-colors ${
@@ -330,7 +330,7 @@ export default function CustomerDashboard() {
                       : 'text-slate-500 hover:bg-slate-100'
                   }`}
                 >
-                  {cat === 'all' ? '🍽️ All Categories' : cat}
+                  {cat === 'all' ? '🍽️ All Categories' : `${getFoodIcon(cat)}${cat}`}
                 </button>
               ))}
             </div>
