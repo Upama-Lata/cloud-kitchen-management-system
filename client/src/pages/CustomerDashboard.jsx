@@ -1,3 +1,13 @@
+const getFoodIcon = (name) => {
+  const s = String(name || "").toLowerCase();
+  if (s.includes("fries") || s.includes("shake")) return "🍟 ";
+  if (s.includes("biryani")) return "🍲 ";
+  if (s.includes("kebab")) return "🍢 ";
+  if (s.includes("noodle")) return "🍜 ";
+  if (s.includes("dim")) return "🥟 ";
+  if (s.includes("burger")) return "🍔 ";
+  return "🍛 ";
+};
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Search,
@@ -311,7 +321,7 @@ export default function CustomerDashboard() {
             <div className="flex flex-wrap gap-2 pt-1 border-t border-slate-100">
               {categories.map((cat) => (
                 <button
-                  key={cat}
+                  key={getFoodIcon(cat)}{cat}
                   type="button"
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-3 py-1 rounded-lg text-xs font-semibold transition-colors ${
@@ -320,7 +330,7 @@ export default function CustomerDashboard() {
                       : 'text-slate-500 hover:bg-slate-100'
                   }`}
                 >
-                  {cat === 'all' ? 'All Categories' : cat}
+                  {cat === 'all' ? '🍽️ All Categories' : cat}
                 </button>
               ))}
             </div>

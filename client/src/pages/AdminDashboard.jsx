@@ -1,3 +1,13 @@
+const getFoodIcon = (name) => {
+  const s = String(name || "").toLowerCase();
+  if (s.includes("fries") || s.includes("shake")) return "🍟 ";
+  if (s.includes("biryani")) return "🍲 ";
+  if (s.includes("kebab")) return "🍢 ";
+  if (s.includes("noodle")) return "🍜 ";
+  if (s.includes("dim")) return "🥟 ";
+  if (s.includes("burger")) return "🍔 ";
+  return "🍛 ";
+};
 import React, { useCallback, useEffect, useState } from 'react';
 import {
   ShieldCheck,
@@ -320,7 +330,7 @@ export default function AdminDashboard() {
                     onChange={(e) => setLogFilter({ ...logFilter, category: e.target.value })}
                     className="px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white"
                   >
-                    <option value="all">🍽️ All Categories</option>
+                    <option value="all">🍽️ 🍽️ All Categories</option>
                     <option value="auth">Auth</option>
                     <option value="order">Order</option>
                     <option value="payment">Payment</option>
